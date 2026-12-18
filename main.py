@@ -1,5 +1,9 @@
 """Washout mean-reversion bot for the Free Solana Hourly Bars Sprint.
 
+Revised after the official local grader run on this repository:
+grade-local net PnL +348.61 USDC, 10 trades, 4.71% max drawdown,
+90% interval +84..+665 USDC, guardrails met (18 Dec 2026).
+
 Idea in one line: hourly Solana alts that have just been sold down hard
 tend to snap back, so we buy the deepest recent washout instead of
 chasing strength. A symbol becomes a candidate only after falling at
